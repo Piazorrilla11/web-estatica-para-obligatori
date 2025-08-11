@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café de especialidad — Versión Rosa</title>
+  <style>
+    :root{
+      /* Paleta rosada, suave y legible */
+      --bg:#fff5f8;           /* fondo general rosado muy claro */
+      --ink:#2a1c24;          /* texto principal (alto contraste) */
+      --muted:#654b57;        /* texto secundario */
+      --card:#ffffff;         /* tarjetas blancas */
+      --line:#ffd6e7;         /* bordes sutiles rosados */
+      --brand:#e91e63;        /* acento rosa fuerte */
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+    header{padding:28px 20px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(233,30,99,.12),transparent)}
+    header h1{margin:0 0 6px 0;font-size:1.9rem}
+    header p{margin:0;color:var(--muted)}
+    .idbox{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+    .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.9rem;background:#fff}
+    .brand{color:var(--brand);font-weight:600}
+
+    main{padding:24px 20px;max-width:920px;margin:0 auto}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px;margin:14px 0}
+    h2{font-size:1.15rem;margin:0 0 10px;color:var(--brand)}
+    p{margin:0 0 10px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+
+    footer{padding:22px 20px;color:var(--muted);border-top:1px solid var(--line)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Café de especialidad — Mini sitio</h1>
+    <p class="brand">Versión rosada, sin imágenes. Contenido demostrativo.</p>
+    <!-- Datos en el header -->
+    <div class="idbox" aria-label="Datos del estudiante">
+      <span class="badge">Nombre: <strong>Maria Pia Zorrilla</strong></span>
+      <span class="badge">N.º estudiante: <strong>365530</strong></span>
+      <span class="badge">Grupo: <strong>15A</strong></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="quees">
+      <h2 id="quees">¿Qué es café de especialidad?</h2>
+      <p>Para fines de práctica, este texto es ilustrativo. Un café puede considerarse "de especialidad" cuando la cadena completa (cultivo, proceso, tueste y preparación) apunta a la calidad.</p>
+    </section>
+
+    <section class="card grid" aria-labelledby="secciones">
+      <article>
+        <h2 id="secciones">Notas básicas</h2>
+        <p>Origen, proceso y tueste influyen en el sabor. Aquí solo maquetamos contenido.</p>
+      </article>
+      <article>
+        <h2>Métodos comunes</h2>
+        <p>Prensa, V60, moka… Lista referencial, sin precisión técnica requerida.</p>
+      </article>
+      <article>
+        <h2>Consejo rápido</h2>
+        <p>Molido fresco + agua limpia = mejor taza. Texto de ejemplo.</p>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="cta">
+      <h2 id="cta">Contacto</h2>
+      <p>Consultas ficticias a <a href="#">cafespecialidad@example.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <small>Mini sitio sin imágenes. HTML + CSS básicos.</small>
+  </footer>
+</body>
+</html>
